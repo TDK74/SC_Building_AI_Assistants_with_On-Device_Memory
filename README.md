@@ -3,7 +3,7 @@
 ### Acknowledgments
 The Python code is from the short course "Building AI Assistants with On-Device Memory" on the DeepLearning.AI platform. The course content is available for free, while the certificate and graded assessments require a paid subscription.  
 For more details, visit:  
-<>
+<https://learn.deeplearning.ai/courses/building-ai-assistants-with-on-device-memory>
 
 ### Description
 This repository contains only Python code from my practice after each lesson.  
