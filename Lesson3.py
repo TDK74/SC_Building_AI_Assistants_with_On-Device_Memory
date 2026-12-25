@@ -1,8 +1,7 @@
-from qdrant_edge import (Distance, EdgeConfig, EdgeShard, EdgeVectorParams, FieldCondition, Filter,
-                        MatchValue, Point, Query, QueryRequest, RangeFloat, UpdateOperation)
-
 from helper import *
-
+from qdrant_edge import (Distance, EdgeConfig, EdgeShard, EdgeVectorParams, FieldCondition, Filter,
+                        MatchValue, PayloadSchemaType, Point, Query, QueryRequest, RangeFloat,
+                        UpdateOperation)
 
 # %%
 SHARD_DIR = fresh_start("./mem_shard")
@@ -49,8 +48,6 @@ hits = shard.query(QueryRequest(query= Query.Nearest(question_vector, using= "te
 results_table(hits, "Closest memories", query= question)
 
 # %%
-from qdrant_edge import PayloadSchemaType
-
 shard.update(UpdateOperation.create_field_index("category", PayloadSchemaType.Keyword))
 shard.update(UpdateOperation.create_field_index("price", PayloadSchemaType.Float))
 
