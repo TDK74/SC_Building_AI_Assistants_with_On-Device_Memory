@@ -1,7 +1,9 @@
 from helper import *
+from IPython.display import display
 from qdrant_edge import (Distance, EdgeConfig, EdgeShard, EdgeVectorParams, FieldCondition, Filter,
                         MatchValue, PayloadSchemaType, Point, Query, QueryRequest, RangeFloat,
                         UpdateOperation)
+
 
 # %%
 SHARD_DIR = fresh_start("./mem_shard")
